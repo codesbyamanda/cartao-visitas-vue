@@ -1,0 +1,13 @@
+/* Reset global — FORA do App.vue */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d0d14;
+  min-height: 100vh;
+}
